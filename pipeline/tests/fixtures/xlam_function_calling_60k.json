@@ -1,0 +1,8 @@
+[
+  {"query": "Get the exchange rate between USD and EUR, using USD as the base currency.",
+   "tools": "[{\"name\": \"get_exchange_rate\", \"description\": \"Get the exchange rate between two currencies\", \"parameters\": {\"base_currency\": {\"type\": \"string\", \"description\": \"Base currency\", \"required\": true}, \"target\": {\"type\": \"string\", \"description\": \"Target currency\", \"required\": true}}}]",
+   "answers": "[{\"name\": \"get_exchange_rate\", \"arguments\": {\"base_currency\": \"USD\", \"target\": \"EUR\"}}]"},
+  {"query": "Find flights from NYC to Paris and a hotel in Paris for my trip.",
+   "tools": "[{\"name\": \"search_flights\", \"description\": \"Search flights\", \"parameters\": {\"origin\": {\"type\": \"string\", \"description\": \"Origin\", \"required\": true}, \"destination\": {\"type\": \"string\", \"description\": \"Destination\", \"required\": true}}}, {\"name\": \"search_hotels\", \"description\": \"Search hotels\", \"parameters\": {\"location\": {\"type\": \"string\", \"description\": \"Location\", \"required\": true}}}]",
+   "answers": "[{\"name\": \"search_flights\", \"arguments\": {\"origin\": \"NYC\", \"destination\": \"Paris\"}}, {\"name\": \"search_hotels\", \"arguments\": {\"location\": \"Paris\"}}]"}
+]

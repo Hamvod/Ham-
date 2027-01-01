@@ -1,0 +1,9 @@
+[
+  {"system": "You are an expert in composing functions. You are given a question and a set of possible functions. Here are the functions: [{\"name\": \"Trending Videos\", \"description\": \"Fetch the latest trending videos\", \"parameters\": {\"type\": \"object\", \"properties\": {}, \"required\": []}}, {\"name\": \"Quotes by Keywords\", \"description\": \"Fetch quotes\", \"parameters\": {\"type\": \"object\", \"properties\": {\"word\": {\"type\": \"string\", \"description\": \"Keyword\"}}, \"required\": [\"word\"]}}]. Based on the question, make one or more function calls.",
+   "conversations": [
+     {"from": "user", "value": "Could you please show me the latest trending videos on YouTube?"},
+     {"from": "assistant", "value": "[Trending Videos()]"},
+     {"from": "tool", "value": "[{\"name\": \"Trending Videos\", \"results\": {\"videos\": [{\"id\": \"v1\", \"title\": \"AI news\"}]}}]"},
+     {"from": "assistant", "value": "Here are the latest trending videos: 'AI news'."}
+   ]}
+]

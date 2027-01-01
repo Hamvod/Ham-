@@ -1,0 +1,12 @@
+[
+  {"id": "hermes-1",
+   "conversations": [
+     {"from": "system", "value": "You are a function calling AI model. You are provided with function signatures within <tools> </tools> XML tags."},
+     {"from": "human", "value": "What's the weather like in Tokyo right now?"},
+     {"from": "gpt", "value": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Tokyo\"}}\n</tool_call>"},
+     {"from": "tool", "value": "{\"temperature\": 21, \"condition\": \"cloudy\"}"},
+     {"from": "gpt", "value": "It's currently 21°C and cloudy in Tokyo."}
+   ],
+   "tools": "[{\"type\": \"function\", \"function\": {\"name\": \"get_weather\", \"description\": \"Get current weather\", \"parameters\": {\"type\": \"object\", \"properties\": {\"city\": {\"type\": \"string\", \"description\": \"The city name.\"}}, \"required\": [\"city\"]}}}]",
+   "category": "Weather", "subcategory": "Current", "task": "Get weather"}
+]
