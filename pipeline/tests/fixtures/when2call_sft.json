@@ -1,0 +1,12 @@
+[
+  {"tools": "[{\"type\": \"function\", \"function\": {\"name\": \"get_ico\", \"description\": \"Get completed ICOs\", \"parameters\": {\"type\": \"object\", \"properties\": {\"sector\": {\"type\": \"string\", \"description\": \"Sector\"}}, \"required\": [\"sector\"]}}}]",
+   "messages": [
+     {"role": "user", "content": "Show me completed ICOs in the healthcare sector sorted by funds raised."},
+     {"role": "assistant", "content": "<TOOLCALL>{\"name\": \"get_ico\", \"arguments\": {\"sector\": \"healthcare\"}}</TOOLCALL>"}
+   ]},
+  {"tools": "[]",
+   "messages": [
+     {"role": "user", "content": "What is 2+2?"},
+     {"role": "assistant", "content": "2+2 equals 4."}
+   ]}
+]

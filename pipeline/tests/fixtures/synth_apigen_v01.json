@@ -1,0 +1,9 @@
+[
+  {"func_name": "number_to_binary", "func_desc": "Converts a number to a binary string.", "tools": "[]", "query": "What is the binary representation of the numbers 5 and 10?", "answers": "The query cannot be answered, no tools were provided.", "model_name": "x", "hash_id": "a"},
+  {"func_name": "cartesian_to_polar_2D", "func_desc": "Convert 2D Cartesian coordinates to polar coordinates.",
+   "tools": "[{\"type\": \"function\", \"function\": {\"name\": \"cartesian_to_polar_2D\", \"description\": \"Convert 2D Cartesian coordinates to polar coordinates.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"x\": {\"type\": \"number\", \"description\": \"The x-coordinate.\"}, \"y\": {\"type\": \"number\", \"description\": \"The y-coordinate.\"}}, \"required\": [\"x\", \"y\"]}}}]",
+   "query": "Convert the Cartesian coordinates (3, 4) to polar coordinates.", "answers": "cartesian_to_polar_2D(x=3, y=4)", "model_name": "x", "hash_id": "b"},
+  {"func_name": "get_temp_str", "func_desc": "Returns a formatted temperature string.",
+   "tools": "[{\"type\": \"function\", \"function\": {\"name\": \"get_temp_str\", \"description\": \"Returns temperature.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"city\": {\"type\": \"string\", \"description\": \"City name.\"}}, \"required\": [\"city\"]}}}]",
+   "query": "What is the temperature in Paris?", "answers": "The given question lacks the parameters required by the function.", "model_name": "x", "hash_id": "c"}
+]

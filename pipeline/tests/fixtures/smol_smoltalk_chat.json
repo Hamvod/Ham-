@@ -1,0 +1,11 @@
+[
+  {"messages": [
+     {"role": "user", "content": "You are a person who loves ice cream and you adore dogs. How excited are you that there is a new ice cream truck in town that caters to dogs?"},
+     {"role": "assistant", "content": "I am absolutely over the moon! A new ice cream truck in town is always a reason to celebrate."}
+   ], "source": "smol-magpie-ultra-short"},
+  {"messages": [
+     {"role": "system", "content": "You're an AI assistant for text re-writing. Rewrite the input text to make it more concise while preserving its core meaning."},
+     {"role": "user", "content": "Hi Michael, I hope you're doing well! I wanted to reach out about the upcoming exhibition."},
+     {"role": "assistant", "content": "Hi Michael, reaching out about the upcoming exhibition."}
+   ], "source": "smollm-rewrite-30k"}
+]

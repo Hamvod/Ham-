@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# Build outputs (large data artifacts stay out of Git)
+pipeline/data/
+
+# Editors / OS
+.DS_Store

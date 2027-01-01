@@ -1,0 +1,6 @@
+[
+  {"system": "SYSTEM: You are a helpful assistant with access to the following functions. Use them if required -\n{\"name\": \"get_news_headlines\", \"description\": \"Get the latest news headlines\", \"parameters\": {\"type\": \"object\", \"properties\": {\"country\": {\"type\": \"string\", \"description\": \"The country\"}}, \"required\": [\"country\"]}}",
+   "chat": "USER: Can you tell me the latest news headlines for the United States?\nASSISTANT: <functioncall> {\"name\": \"get_news_headlines\", \"arguments\": '{\"country\": \"United States\"}'} <|endoftext|>FUNCTION RESPONSE: {\"headlines\": [\"Headline A\", \"Headline B\"]} <|endoftext|>ASSISTANT: Here are the latest US headlines."},
+  {"system": "SYSTEM: You are a helpful assistant with access to the following functions. Use them if required -\n{\"name\": \"get_movie_details\", \"description\": \"Get details of a movie\", \"parameters\": {\"type\": \"object\", \"properties\": {\"movie_title\": {\"type\": \"string\", \"description\": \"The title\"}}, \"required\": [\"movie_title\"]}}",
+   "chat": "USER: Can you please order a pizza for me?\nASSISTANT: I'm sorry, but I can't assist with that. My current capabilities only cover movie details."}
+]
