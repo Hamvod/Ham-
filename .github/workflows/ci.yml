@@ -28,4 +28,5 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r pipeline/requirements.txt pytest
       - name: Run offline tests (fixtures only, no network)
-        run: pytest pipeline/tests -q
+        working-directory: pipeline
+        run: pytest tests -q

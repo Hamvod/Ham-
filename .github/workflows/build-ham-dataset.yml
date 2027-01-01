@@ -51,7 +51,8 @@ jobs:
           pip install -r pipeline/requirements.txt pytest
 
       - name: Run offline tests (guard before spending download time)
-        run: pytest pipeline/tests -q
+        working-directory: pipeline
+        run: pytest tests -q
 
       - name: Check HF_TOKEN secret
         env:
