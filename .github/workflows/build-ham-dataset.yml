@@ -54,13 +54,24 @@ jobs:
         working-directory: pipeline
         run: pytest tests -q
 
-      - name: Check HF_TOKEN secret
+      - name: Check HF token secret
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_HUB_TOKEN: ${{ secrets.HF_HUB_TOKEN }}
+          HUGGINGFACE_TOKEN: ${{ secrets.HUGGINGFACE_TOKEN }}
+          HUGGING_FACE_HUB_TOKEN: ${{ secrets.HUGGING_FACE_HUB_TOKEN }}
         run: |
-          if [ -z "$HF_TOKEN" ]; then
-            echo "::error::Secret HF_TOKEN is not set. Add it under Settings → Secrets and variables → Actions."
+          if [ -z "$HF_TOKEN" ] && [ -z "$HF_HUB_TOKEN" ] && [ -z "$HUGGINGFACE_TOKEN" ] && [ -z "$HUGGING_FACE_HUB_TOKEN" ]; then
+            echo "::error::No HF token secret found. Expected one of: HF_TOKEN, HF_HUB_TOKEN, HUGGINGFACE_TOKEN, HUGGING_FACE_HUB_TOKEN as a REPOSITORY secret (Settings → Secrets and variables → Actions → Repository secrets), not an environment secret."
             exit 1
+          fi
+          if [ -z "$HF_TOKEN" ]; then
+            first_non_empty=""
+            for v in "$HF_HUB_TOKEN" "$HUGGINGFACE_TOKEN" "$HUGGING_FACE_HUB_TOKEN"; do
+              if [ -n "$v" ]; then first_non_empty="$v"; break; fi
+            done
+            echo "HF_TOKEN is empty; exporting the first non-empty alternative token as HF_TOKEN."
+            echo "HF_TOKEN=$first_non_empty" >> "$GITHUB_ENV"
           fi
 
       - name: Build dataset
